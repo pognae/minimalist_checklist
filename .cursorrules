@@ -1,0 +1,18 @@
+# 프로젝트: Focus5 - 미니멀 글래스모피즘 체크리스트
+
+## 기술 스택
+- Framework: Flutter
+- State Management: GetX (단순하고 빠른 상태 관리)
+- UI Style: Glassmorphism (BackdropFilter 활용)
+- Storage: GetStorage (설정 및 할 일 로컬 저장)
+- Ads: Google Mobile Ads (AdMob)
+
+## 핵심 비즈니스 로직
+1. 할 일 제한: 하루에 딱 5개만 등록 가능 (`list.length >= 5` 시 등록 버튼 비활성화).
+2. 초기화 로직: '모두 지우기' 또는 '새로 시작' 버튼 클릭 시 전면 광고(Interstitial Ad) 실행 후 데이터 초기화.
+3. 데이터 보존: 앱을 껐다 켜도 5개의 할 일 상태가 유지됨.
+
+## 개발 규칙
+- 모든 UI 컴포넌트는 Glassmorphism 스타일을 유지할 것.
+- 애니메이션 패키지 `flutter_animate`를 사용하여 부드러운 전환 효과 적용.
+- 가독성을 위해 `Pretendard` 또는 `Inter` 폰트 사용.
